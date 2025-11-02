@@ -15,4 +15,8 @@ Gastspreker: Martijn Nieuwenhuizen
 17-10-2025
 Gastpsreker: Vasilis van Gemert
 - https://vasilis.nl/
-- Heeft gesproken over hoe je inclusieve designs maakt.
+- Toegankelijkheid is belangrijk--> maak het bruikbaar voor iedereen.
+- Maak een ontwerp op basis van een telefoon, laptop een groot scherm etc.
+- Behoud herkenbaarheid door vertrouwde patronen en structuren te gebruiken, behou hierbij dezelfde style in de opbouw van je website.
+- Focus op de kerninhoud--> wat echt belangrijk is, moet meteen zichtbaar zij.
+- Voeg waarde toe aan elke pagina, vermijd overbodige details.
