@@ -1,3 +1,13 @@
+14-11-2025
+Welke feedback heb je gegeven aan een ander team?
+
+wat heb je gezien bij een ander team wat 
+
+
+
+
+
+
 12-11-2025
 * schrijf drie dingen op die je vandaag hebt geleerd over CSS
 1. DRY--> dont repeat yourself in code 
