@@ -1,4 +1,24 @@
 17-11-2025
+Deze begrippen zijn langsgekomen, ken je ze nu? Leg ze uit:
+* Basisregels voor goede leesbare teksten
+Fontsize min 16px
+Regelafstand 1.4
+regellengte 10-12 woorden
+
+* Font stack
+Een lijst van lettertypefamilies die gebruikt wordt als de ene niet beschikbaar is op het systeem van de gebruiker.
+
+* Font-family: serif, sans-serif, monospace,... (nog meer?)
+Een font family is een verzamenling van alle stylen lettertypes.
+
+* @font-face 
+Is een CSS-regel die wordt gebruikt om aangepaste lettertypen te specificeren die vervolgens op een website worden weergegeven.
+* Hyphens
+Hyphens is een CSS-eigenschap die bepaalt hoe woorden worden gesplitst met een koppelteken wanneer tekst over meerdere regels wordt gebroken.
+
+* Absolute length units
+Dit zijn vaste maten in css die niet veranderen bij schermgrootte.
+
 
 14-11-2025
 * Welke feedback heb je gegeven aan een ander team?
