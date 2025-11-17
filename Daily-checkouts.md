@@ -1,8 +1,14 @@
+17-11-2025
+
 14-11-2025
-Welke feedback heb je gegeven aan een ander team?
+* Welke feedback heb je gegeven aan een ander team?
+De volgorde waarin ze de stylesheet code hadden geschreven, dus ze begonnen met kleur en begonnen later in hun code niet met kleur maar met een ander onderwerp.
 
-wat heb je gezien bij een ander team wat 
+* Wat heb je gezien bij een ander team wat in de gezamenlijke styleguide opgenomen gaat worden?
+De manier van de namen schrijven in hun css file. Sommige naamgevingen waren niet duidelijk genoeg of werden anders geschreven.
 
+* Je hebt (als het goed is) issues assigned gekregen; wanneer ga je deze issues verwerken?
+We hebben met ons groepje besproken om ze vandaag te verwerken. 
 
 
 
