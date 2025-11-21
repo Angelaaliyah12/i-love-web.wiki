@@ -1,3 +1,19 @@
+21-11-2025
+Maak je genoeg gebruik van de gezamenlijke stylesheet?
+- Ik heb voor nu alleen de stylesheet gekoppeld aan mijn html bestand. Mijn css code moet ik nog overmaken naar die van de gezamenlijke stylsheet.
+
+Benoem twee voorbeelden hoe je gebruik maakt van de cascade.
+1.
+2.
+Schrijf drie custom properties op die je gebruikt in je eigen repo vanuit de gezamenlijke stylesheet.
+1.
+2.
+3.
+
+Heb je door de code/design review verbeterpunten gevonden voor de gezamenlijke stylesheet? Welke issues zijn er op de gezamenlijke repo ingeschoten (op basis van jouw werk)?
+- Omdat ik nog niet het heb verwerkt heb ik geen verbeterpunten ontvangen.
+Voeg de DOD "je maakt gebruik van de gedeelde stylesheet, de CSS cascade, specificity en custom properties" toe aan Portflow.
+
 17-11-2025
 Deze begrippen zijn langsgekomen, ken je ze nu? Leg ze uit:
 * Basisregels voor goede leesbare teksten
