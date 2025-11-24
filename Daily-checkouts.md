@@ -1,14 +1,26 @@
 21-11-2025
+Bewaar de verschillende bronnen uit de workshop, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
+
+https://lawsofux.com/law-of-common-region/ --> 
+https://lawsofux.com/law-of-proximity/ --> objecten lijken op groepen door spacing en/of hoe dicht ze op elkaar zitten
+https://lawsofux.com/law-of-similarity/ -->
+
+Noem 2 dingen die je nog wil leren: 
+1. Ik wil leren hoe ik mijn pagina overzichtelijk kan maken door middel van proximity.
+2. Ik wil leren hoe ik meer gebruik kan maken van law of similarity in mijn website.
+Geef 1 iemand een compliment:
+- Oumaima--> Goeie duidelijke presentatie gegeven. Ik begrijp nu ook wat haar onderdeel betekend.
+21-11-2025
 Maak je genoeg gebruik van de gezamenlijke stylesheet?
 - Ik heb voor nu alleen de stylesheet gekoppeld aan mijn html bestand. Mijn css code moet ik nog overmaken naar die van de gezamenlijke stylsheet.
 
 Benoem twee voorbeelden hoe je gebruik maakt van de cascade.
-1.
-2.
+1. CAscade is dat je meerdere layers hebt en de laatste layer is de gene die gepakt word en dus gebruikt word. Je maakt hier gebruik van door nesting van je code.
+2. Je maakt hier gebruik van door meerdere codes over hetzelfde onderwerp te schrijven.
 Schrijf drie custom properties op die je gebruikt in je eigen repo vanuit de gezamenlijke stylesheet.
-1.
-2.
-3.
+1. color
+2. fontsize
+3. fontfamily
 
 Heb je door de code/design review verbeterpunten gevonden voor de gezamenlijke stylesheet? Welke issues zijn er op de gezamenlijke repo ingeschoten (op basis van jouw werk)?
 - Omdat ik nog niet het heb verwerkt heb ik geen verbeterpunten ontvangen.
