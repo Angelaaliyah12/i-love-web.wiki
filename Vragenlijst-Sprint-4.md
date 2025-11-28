@@ -21,16 +21,26 @@ Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en 
 https://github.com/Angelaaliyah12/wcag-audit/wiki
 
 Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
- 🙂‍↕️
+ 🙂‍↕️ (ik heb mijn basis html nooit aan een issue gekoppeld.
+https://github.com/Angelaaliyah12/your-tribe-profile-card/issues/4 
 
 Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
  🤠
+https://github.com/Angelaaliyah12/look-and-feel-corporate-identity/issues/15
+
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
 💩 
+<img width="366" height="128" alt="image" src="https://github.com/user-attachments/assets/1a44a6a2-fcc7-47fb-8828-e3d4ea59d264" />
+
+
 Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren.
  🤓
+https://github.com/Angelaaliyah12/all-human-accessible-website/issues/7
+
 Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen.
  😘
+https://github.com/Angelaaliyah12/look-and-feel-styleguide
+
 Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders.
  🤷‍♀️
 Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken.
