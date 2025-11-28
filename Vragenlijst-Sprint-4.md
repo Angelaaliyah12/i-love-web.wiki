@@ -1,15 +1,28 @@
 Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.
  😁
+https://github.com/users/Angelaaliyah12/projects/5
+
 Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.
  😎
+https://github.com/Angelaaliyah12/look-and-feel-corporate-identity/blob/main/style.css 
+https://github.com/Angelaaliyah12/look-and-feel-corporate-identity/blob/main/index.html
+
 Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.
  🫡
+https://www.figma.com/design/1xIszJi0KyWgSCZWZKosww/Untitled?node-id=0-1&p=f&t=ih3gd8x1PWpgAd6C-0
+
 Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren.
- 😀
+ 😀[
+<img width="469" height="137" alt="image" src="https://github.com/user-attachments/assets/8dd3da23-3e86-4c79-9525-4f8183d2f0be" />
+](https://github.com/Angelaaliyah12/layout-in-css/issues)
+
 Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken.
  🙂
+https://github.com/Angelaaliyah12/wcag-audit/wiki
+
 Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg.
  🙂‍↕️
+
 Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier.
  🤠
 Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten.
