@@ -1,3 +1,8 @@
+3-12-2025
+Schrijf hoe ver je bent gekomenn met de 3e opdracht en wat moet je daar nog voor doen?
+- Ik heb via codepen de achtergrond kleur van een artikel veranderd door op een knop te drukken
+Schrijf welke lesje je aan het doen bent van de JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
+- Ik ben hier nog niet mee begonnen
 21-11-2025
 Bewaar de verschillende bronnen uit de workshop, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
 
