@@ -1,8 +1,17 @@
+15-12-2025
+Stel jezelf 3 studievragen over navigeren en label.
+- 1. Je hebt straatnaambordjes. Dit geeft aan waar de gebruiker is.
+- 2. Je hebt ook bewegwijzering. Hiermee kan een gebruiker ergens anders naartoe gaan
+- 3. Je hebt ook content navigatie. Hierbij navigeer je in je content
+Wat heb je geleerd van de opdracht user test bespreken? Verwerk de feedback in issues
+- Ik heb geleerd wat een user test precies inhoud en hoe ik het kan opstellen.
+
 3-12-2025
 Schrijf hoe ver je bent gekomenn met de 3e opdracht en wat moet je daar nog voor doen?
 - Ik heb via codepen de achtergrond kleur van een artikel veranderd door op een knop te drukken
 Schrijf welke lesje je aan het doen bent van de JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd?
 - Ik ben hier nog niet mee begonnen
+
 21-11-2025
 Bewaar de verschillende bronnen uit de workshop, noteer per bron waar het over gaat en link naar de voorbeelden die je hebt gemaakt of gaat maken.
 
