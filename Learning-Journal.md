@@ -1,3 +1,4 @@
+16-1-2026
 * Wat ging goed bij de User Test en wat zou je de volgende keer beter doen?
 Mijn user test kon niet gedaan worden omdat ik niets had om te laten testen. Voor de volgende keer zou ik niet alleen iets hebben om te laten testen maar ook een goeie duidelijke user story erbij maken voor de duidelijkheid.
 
