@@ -17,7 +17,7 @@ Hij vind de beste codes zijn codes die je misschien nooit hoeft te schrijven
 - ander model bedacht= Managing uncertainty and complexity
    - your goal--> uncertainty stay here(eenvoudige code die je al kent)--> complexity (hoe moeijlijk is het om te creeeeren)
 - Gebruiken react
-- 
+
 
 
   
