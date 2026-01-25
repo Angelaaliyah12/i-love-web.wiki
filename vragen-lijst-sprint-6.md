@@ -56,3 +56,6 @@
 
 * Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is.
 - 3pnt
+
+# Totaal
+49 punten
