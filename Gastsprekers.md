@@ -20,4 +20,37 @@ Hij vind de beste codes zijn codes die je misschien nooit hoeft te schrijven
 - Zie astro
 
 
-  
+21-11-2025
+# ## **Trystian Offerman**
+
+## About:
+Trystian Offerman heeft een presentatie gegeven over wat voor werk hij doet en hoe zijn werk in elkaar zit. Wat voor mensen ervoor nodig zijn en wie wat doet. Zodat we een betere beeld krijgen van het proces en hoe alles precies in elkaar zit.
+
+### Notities:
+
+-Overwerken met styleguides, Design systems en componenten @Decathlon
+- Staffengineer= Maakt gehele websites gericht op ecommerce en data kant.
+- How E-commerce is organized:
+> - Upperfunnel
+> - homepage 
+> - Search
+Teams upperfunnel:
+> - Navigatie team
+> - Productpage, catalog, SEO, Search and ranking, OMS team, inspire price & promo, recommendations etc
+Productpage team:
+- Engineering manager, productmanager, designer 2x content design ux design.
+Frontend engineers 6x
+- Zehebben 1 repository
+- Design sytstem= 1 centrale plaat waar je je design regelt en dus ook je code.
+- Designers en engeneering komt dan dus bij elkaar
+- Ze hebben een styleguide waarin de kleuren staan beschreven
+- Foundation-spacing staat ook weergegeven, allemaal in figma designs
+- Design token--> je core value--> komt ook in figma terug de code (dus eigenlijk een soort van breakdown schets)
+- Design en engeneering moeten daarom dus ook dezelfde taal kunnen spreken
+- accesibility is altijd erbij betrokken en niet pas op het einde maar gewoon tijdens.
+- Ze hebben altijd bepaalde basic low effort componenten in hun sytsteem zodat ze makkelijk te plaatsen en bewerken zijn.
+- Dis je moet je componenten flexible maken en composible
+
+
+
+
