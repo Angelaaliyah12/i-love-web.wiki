@@ -1,31 +1,31 @@
 4-2-2026
 
 * Hoe zou je Liquid beschrijven?
-- Liquid is een template taal die door shopify is gemaakt. Je combineert html en databese samen
+ Liquid is een template taal die door shopify is gemaakt. Je combineert html en databese samen
 
 * Wat kun je met Liquid filters doen?
 - JSON netjes tonen, datum mooi weergeven
 
 * Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?
-- Nope je ziet de opgehaalde code ervan in de browser
+Nope je ziet de opgehaalde code ervan in de browser
 
 * Waar wordt Liquid code uitgevoerd?
-- Bij NodeJS
+Bij NodeJS
 
 * Waar wordt HTML uitgevoerd?
-- In je browser die je gebruikt
+In je browser die je gebruikt
 
 * Wat is een route?
-- URL code waar de gebruiker naartoe kan gaan.
+URL code waar de gebruiker naartoe kan gaan.
 
 * Wat hebben routes met bestandnamen te maken?
-- De route gaat naar de bestandnaam
+De route gaat naar de bestandnaam
 
 * Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? Kon dat vorig semester wel?
-- Ja want dat is de naam van de route. Vorig semester kon je dit niet zien.
+Ja want dat is de naam van de route. Vorig semester kon je dit niet zien.
 
 * Wat doet JSON.parse()?
-- Dat zet een JSON string om naar een JS object zodat je dan daardoor de data kan gebruiken ervan
+Dat zet een JSON string om naar een JS object zodat je dan daardoor de data kan gebruiken ervan
 
 
 
