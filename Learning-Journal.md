@@ -1,3 +1,9 @@
+6-2-2026
+Service-side code
+- Hoe je de datum anders kan noteren
+- Naam ophalen
+- console.log>haalt je gekozen data op
+
 4-2-2026
 
 Hoe zou je Liquid beschrijven?
