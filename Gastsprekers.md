@@ -1,3 +1,28 @@
+13-2-2026
+## **Susan Lau**
+_van Campspace over server-side rendering_
+
+campspace is beetje zelfde als airbnb
+- Houd meer van backend is makkelijker voor haar
+- werkt met twig
+- laat zien hoe je korter je code kan schrijven met een identifyer
+- al hun gegevens zetten ze in een aparte map in database
+elasticsearch--> in json format zet je alle gegevens in. hiermee kan je je content filteren
+- Veel data in een pagina laten zien verwerken met scrollen of aantal paginas laten zien etc om lang loaden te voorkomen
+- de link komt door de request 
+getting content van een specifieke element zodat niet de hele html geload word
+- kan data krijgen met api zodat ook niet iedereen acces heeft op je databese
+-frontend en backend moeten gezamenlijk kijken wat er gezien moet worden en wat dus gedaan word in de backend zodat het niet nog gedaan hoeft te worden in de frontend
+- if en set statements gebruiken 
+- local en production enviroment--> Je local enviroment is dan hetzelfde maar met wat minder data om het makkelijker te zien hoe het werkt en minder zwaar is.
+- Wat voor elements zijn belangrijk om te behouden je moet bekijken hoe een element op verschillende manieren eruit kan zien als je veel tekst hebt vs weinig tekst etc.
+
+**Proces:**
+1. what data do i need
+2. how do i get to that data 
+3. then code
+
+
 16-1-2026
 
 ## **Marcel Fleuren**
