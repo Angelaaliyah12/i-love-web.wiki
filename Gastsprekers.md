@@ -1,3 +1,18 @@
+6-3-2026
+## **Robin van der Heijden**
+
+werkt bij Q42
+* Waarom accisabilty belangrijk is:
+- sveltekit= framework zodat je niet alles hoeft te schrijven in js
+- nrc puzzelhub
+- Eerst tickets maken (issues) die maken mensen die geen verstand ervan hebben
+- screenreader 
+- accessibility= enhancement--> maakt het niet alleen makkelijk voor mensen die het nodig hebben
+- prefer reduce motion--> storen zich alleen aan beweging--> 
+- accessibility belangrijk voor stage etc
+- rappe componenten--> compenent
+
+
 13-2-2026
 ## **Susan Lau**
 _van Campspace over server-side rendering_
