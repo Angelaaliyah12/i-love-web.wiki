@@ -11,6 +11,8 @@ werkt bij Q42
 - prefer reduce motion--> storen zich alleen aan beweging--> 
 - accessibility belangrijk voor stage etc
 - rappe componenten--> compenent
+- slide.com presentatie platform
+- aan je portfolio werken linked-in
 
 
 13-2-2026
