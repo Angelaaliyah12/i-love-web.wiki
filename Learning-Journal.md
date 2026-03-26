@@ -1,3 +1,17 @@
+25-03-2026
+# Opdracht Feature Detection
+Onderzoek met je tafel onderstaande moderne CSS technieken. Bouw een demo in je Learning Journal en test deze op de browsers die jullie op het whiteboard hebben geschreven. Schrijf een ✅ achter de browser die een feature ondersteunt, schrijf een ❌ als een browser de feature niet ondersteunt.
+
+Verdeel deze CSS technieken met je tafel, zorg ervoor dat jullie alle technieken hebben uitgeprobeerd en getest:
+
+Attr() CSS function
+Scroll-State Container Queries
+Anchor Positioning
+View Transitions
+Styling Details
+Masonry layout
+Scroll-button() CSS pseudo-element
+
 6-2-2026
 Service-side code
 - Hoe je de datum anders kan noteren
