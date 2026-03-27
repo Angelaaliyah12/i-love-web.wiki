@@ -1,3 +1,11 @@
+27-3-2026
+
+##Bram Duvigneau
+- Backend dev--> daarna accibillity--> iets maken dat impact
+-  
+
+
+
 6-3-2026
 ## **Robin van der Heijden**
 
