@@ -1,3 +1,4 @@
+48 punten
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
 - 🤓 2pnt
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
@@ -9,7 +10,7 @@
 5. Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken
 - 🥞 3pnt
 6. Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp
-- 🥞 3pnt
+- 🤓 2pnt
 7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
 - 😅 1pnt
 8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
@@ -25,7 +26,7 @@
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
 - 🤓 2pnt
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
-- 🤓 2pnt
+- 😅 1pnt
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
 - 😅 1pnt
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
@@ -45,6 +46,6 @@
 23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
 - 🤓 2pnt
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
-- 🥞 3pnt
+- 😅 1pnt
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
 - 😅 1pnt ik ken die strategieen niet uit mijn hoofd
