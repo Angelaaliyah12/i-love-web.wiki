@@ -1,3 +1,21 @@
+13-4-2026
+- Leg uit hoe je de feature kunt testen, veranderen of uitzetten in verschillende browsers
+Wij hebben Javascript gekozen. Dit kan je testen door JS uit te schakelen op je device. Dit kan je via de meeste devices doen via instelingen en dan js opzoeken en het uitzetten. 
+
+- Leg uit welke extensies hiervoor ingezet kunnen worden, en hoe makkelijk die werken
+Je kan via de extensie Web developer de Javascript uitzetten. Je kan via deze extensie ook andere dingen uitzetten en testen.
+
+- Leg uit waar normale eindgebruikers tegenaan lopen; wij web developers zijn een uitzondering
+Voor mensen 
+
+- Toon de problemen, cijfers, meningen en onderzoeken
+
+
+- Leg uit hoe je de problemen zou kunnen oplossen of voorkomen
+
+
+
+
 15-12-2025
 Stel jezelf 3 studievragen over navigeren en label.
 - 1. Je hebt straatnaambordjes. Dit geeft aan waar de gebruiker is.
