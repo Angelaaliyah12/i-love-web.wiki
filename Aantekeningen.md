@@ -1,3 +1,6 @@
+
+<img width="594" height="286" alt="image" src="https://github.com/user-attachments/assets/04029595-f208-49ee-be51-e30aaa47d8f4" />
+
 ## Performance-audit:
 
 De Web Vitals metrics: Hiermee meet je de snelheid van websites
