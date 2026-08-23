@@ -1,4 +1,5 @@
 42 punten
+
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 - Server-side is js server en client side js is een aparte js bestand. 
 2pnt
