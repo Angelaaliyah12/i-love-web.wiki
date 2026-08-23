@@ -1,0 +1,79 @@
+42 punten
+1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+- Server-side is js server en client side js is een aparte js bestand. 
+2pnt
+1. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
+- Voor server-side kan je console log gebruiken om je code te debuggen. 
+1pnt
+1. Ik kan GET en POST routes aanmaken en request parameters gebruiken 
+https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/server.js#L239
+2pnt
+1. Ik kan server-side JSON data fetchen uit een REST API
+https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/server.js#L249
+2pnt
+1. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
+https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/server.js#L64
+2pnt
+1. Ik snap wat de async en await keywords doen in JavaScript code
+- async pauzeert de uitvoering tot dat een promise is opgelost
+2pnt
+1. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+try en catch gebruik je om fouten op te vangen wanneer je json parst.
+try probeert de code uit, catch laat zien wat er fout is gegaan
+1 pnt
+1. Ik kan met een client-side fetch een werkend formulier verrijken
+- https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/public/scripts/script.js#L16
+2pnt
+1. Ik kan multi-page en single-page view transitions inzetten en aanpassen
+- Ik heb nog niet gewerkt met view transitions, maar ik heb wel eerder aan de css class meegedaan hierover
+1pnt
+1. Ik kan verschillende manieren van responsive images uitleggen en toepassen
+-  je hebt srcset, pictures en lazy loading
+2pnt
+1. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+- met lighthouse je kan ze oplossen door te zoeken wat je moet doen meestal staan er linkjes toegevoegd.
+3pnt
+1. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+- door loading en succes states toe te voegen
+2pnt
+1. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+- loading lazy en pictures kan je hiervoor gebruiken voor rekeninghouden met oudere browsers. @support, if else bij client side js, fallbacks in css maken en verschillende ondersteunde img
+2pnt
+1. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+- 2pnt
+1. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+-2pnt
+1. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+- https://github.com/MaartentePoele/pleasurable-ui/pull/57
+1pnt
+1. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+- Ik valideer niet perse mijn formulier ik geef wel feedback mee met de loading en succes state.
+1pnt
+1. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+- Voeg aria label alleen toe wanneer het met html niet kan
+bron: https://niekderksen.nl/artikelen/blog/de-5-regels-van-aria/
+https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/views/favorieten.liquid#L207
+2pnt
+1. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+- Layout shift is wanneer knoppen zich verplaatsen of afbeeldingen content wegduwen etc. Ditkan komen doordat er geen vaste hoogte of breedte is gegeven aan een image of doordat de tekst font geladen moet worden etc. Je meet dit door CLS dat kan je doen via lighthouse.
+2pnt
+1. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+- Met de performance test hebben we hiermee gewerkt deverschillende core web vitals zijn lcp, inp en cls je kan het meten door de lighthouse test,  PageSpeed Insights en WebPageTest> https://github.com/Angelaaliyah12/performance-audit/wiki/Lighthouse-Performance-test
+2pnt
+1. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+- Hiervoor heb ik nu nog alleen de loading state toegevoegd zie de link van de volgende vraag. succes state animatie transitie loading lazy kan je hiervoor ook toepassen
+2pnt
+1. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+- Ik heb de loading state en succes state gemaakt > https://github.com/Angelaaliyah12/proof-of-concept/blob/main/public/scripts/script.js#L18
+2pnt
+1. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+- ik heb niet echt een bepaald effect toegevoegd aan mijn ui. maar dit zou je gewoon verder kunnen doen met css
+1pnt
+1. Ik kan scroll-driven animations inzetten om de UI beter te maken
+- ik heb een scroll animatie gezet op mijn index pagina
+ https://github.com/Angelaaliyah12/proof-of-concept/blob/ae09285082f0b2bdae1198983634d46a8fe194ab/public/styles/style.css#L171
+1pnt
+1. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+- ik heb if else gebruikt in mijn js, maar je kan dit ook verbeteren met @support, <pictures> 
+1pnt
