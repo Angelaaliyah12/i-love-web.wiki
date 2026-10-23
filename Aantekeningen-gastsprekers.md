@@ -1,3 +1,47 @@
+23-10-2026
+Spreker:???????
+Toegankelijkheid: 
+arialabel overschrijft alles> niet toegankelijk
+56.1 errors op elke homepage
+aantal mensen beperking> 100% allerlei verschillende situaties kan het je beperken om iets volledig te doen(zoals luide omgeving slechte zicht moe zijn etc.)
+- koppenstructuur moet goed zijn moet h1 hebben
+- lees meer link class aanmaken met visual hidden als naam
+- focus contrast
+- kleurcontrast goed zijn zo > test moet min 4.5:1grote tekst3.1 zijn
+- knop in navigatie voor read about assistance voor grotere toegankelijkheid
+- grotere groepen zijn blinden mensen
+- audit test> 5 onderdelen je noteert max 3 bevindingen
+tabs>je ziet andere inhoud eronder
+radioknoppen je kiest een optiee
+toggle> je zet iets aan of uit
+links> andere pagina
+
+4dingen rekein
+- volgorde
+- wat wil je screenreader zegt
+
+focus style!!!!!!!!!!
+placeholder kleur 2.1:1> 
+wat je ziet moet je ook horen
+tekst in andere taal menu toggle
+hover iets openen ook met esc kunnen sluiten
+title button is de naam van de knop arialabel overschrijft dit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 12-09-2025
 Gastspreker: Tolga Doganer frontend developer bij Funda en ex-student van FDND
 
