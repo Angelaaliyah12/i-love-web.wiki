@@ -1,5 +1,6 @@
 Vragenlijst Semester 3
  totaal 52 punten
+
 1.Ik begrijp JavaScript-fundamenten (variabelen, functies, arrays, objecten, loops).
 2pnt
 2. Ik begrijp gevorderde JavaScript-concepten (destructuring, promises, callbacks, closures).
