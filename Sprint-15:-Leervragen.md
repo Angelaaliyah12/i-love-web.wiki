@@ -3,3 +3,13 @@
 > Door te kijken waar er herhalende code in voor zou komen en dan hiervan een component te maken
 * Hoe heb je ervoor gezorgd dat je met je team weet welke stappen jullie de rest van de sprint nemen?
 > Door te bekijken wat we af willen hebben deze sprint en dan de taken daaruit te verdelen.
+
+# Component as a building block:
+* Wat is het verschil tussen een atom, molecule en organism? Geef een voorbeeld uit je eigen project.
+> een atoom is een klein onderdeel van je website die niet meer verder opgedeeld kan worden zoals een icon. Een molecule zijn dan meerdere atomen samen dus bijvoorbeeld een searchbar. en een organism zijn meerdere moleculen samen zoals de header hva-meter die wij maken in ons project.
+* Waarom is consistente naamgeving belangrijk in een team?
+> Voorkomt verwarring en houd alles overzichtelijk en duidelijk
+* Hoe helpt BEM om CSS overzichtelijk te houden naarmate een project groeit?
+> Vanuit deze manier van je classes schrijven blijft het duidelijk wat welke klas is 
+* Waar liep je tegenaan bij het herstructureren van je componenten, en hoe heb je dat opgelost?
+> n.v.t.
