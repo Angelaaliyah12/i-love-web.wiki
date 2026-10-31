@@ -11,3 +11,13 @@
 * Wat is een sprint 0?
 > Dit is de voorbereidings fase. Bespreekt de team rollen etc.
 
+# Informatie architectuur
+* Wat is informatie architectuur in je eigen woorden?
+> De benodigde informatie op de website die je gaat maken en in welke structuur het opgezet word 
+
+* Welke structuur past het beste bij jouw project en waarom?
+> De boomstructuur want de homepagina is het begin punt. ook de matrixstructuur want Bezoekers kunnen via gerelateerde artikelen, auteurs of onderwerpen verschillende routes volgen.
+
+* Hoe helpt een datamodel bij het bouwen van de website?
+> Door een datamodel weet je wat je nodig hebt en in welke structuur je je website moet opbouwen. Hierdoor word het maken van je website overzichtelijker en duidelijk.
+
