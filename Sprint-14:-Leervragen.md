@@ -36,3 +36,20 @@
 
 * Hoe hebben ze geholpen je ontwerp beter te maken?
 > 
+
+# Core SvelteKit Principles: Runes & Reactivity
+
+* Wat is progressive enhancement in je eigen woorden, en waarom past dit bij SvelteKit?
+> PE is wanneer je een website maakt die volledig functioneerd zonder js. Sveltekit past hier goed bij omdat het gebruikmaakt van server-side rendering en server actions. Hierdoor kunnen pagina's en formulieren ook zonder JavaScript functioneren.
+
+* Welke van de vijf onderzochte FDND projecten had de meeste problemen zonder JavaScript, en wat was daarvan de technische oorzaak?
+> https://africanair.org/ De kaart werd niet opgehaald je kon verder niets meer doen op de website en niets zien.
+
+* Wat is het verschil tussen state die je met runes bijhoudt en state/data die via load() en form actions loopt?
+> state die je met runes behoud gebruik je voor tijdelijke states dus bijvoorbeeld een knop, load gebruik je om data op te halen en form gebruik je om gegevens te versturen en / of op te slaan
+
+* Hoe hielp het bouwen met csr = false je om betere keuzes te maken in je eigen component?
+> Hierdoor zag ik welke onderdelen zonder js moeten werken
+
+* Hoe kan je AI gebruiken om principes en best-practices van een framework te ontdekken?
+> Het kan het me uitleg geven en voorbeelden geven
