@@ -23,3 +23,9 @@
 > We hebben geleerd dat we onze classes consistent moeten benamen.
 * Hoe draagt DRY bij aan schaalbaarheid & teamwork binnen je repo?
 > Hierdoor hoef je niet dezelfde code dubbel te schrijven waardoor het er overzichtelijker eruit ziet en sneller en korter geschreven kan worden.
+
+# Retrospect
+* Wat waren de belangrijkste punten uit de retrospective?
+> Dat we onze taken goed moeten noteren en verdelen met einddatums.
+* Benoem de inzichten die je hebt gekregen rondom de voortgang van je sprint
+> Dat we bij taken einddatums moeten zetten 
