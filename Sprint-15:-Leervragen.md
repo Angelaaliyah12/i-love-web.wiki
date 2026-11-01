@@ -13,3 +13,13 @@
 > Vanuit deze manier van je classes schrijven blijft het duidelijk wat welke klas is 
 * Waar liep je tegenaan bij het herstructureren van je componenten, en hoe heb je dat opgelost?
 > n.v.t.
+
+# Wrap-up
+* Waar zaten de grootste duplicaties in jullie project?
+> De cijfers in de popup en de uitslagen van de hva meter. 
+* Hoe hebben jullie DRY toegepast en waarom was dat de juiste oplossing?
+> We hebben componenten gemaakt
+* Wat heb je geleerd van andere teams en wat heb je direct overgenomen?
+> We hebben geleerd dat we onze classes consistent moeten benamen.
+* Hoe draagt DRY bij aan schaalbaarheid & teamwork binnen je repo?
+> Hierdoor hoef je niet dezelfde code dubbel te schrijven waardoor het er overzichtelijker eruit ziet en sneller en korter geschreven kan worden.
