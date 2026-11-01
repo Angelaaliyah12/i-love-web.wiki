@@ -21,3 +21,11 @@
 * Hoe helpt een datamodel bij het bouwen van de website?
 > Door een datamodel weet je wat je nodig hebt en in welke structuur je je website moet opbouwen. Hierdoor word het maken van je website overzichtelijker en duidelijk.
 
+# Styleguide en kleur in web design
+
+* Welke bronnen uit het onderdeel Color in CSS ga je later nog eens lezen?
+> https://www.smashingmagazine.com/2021/11/guide-modern-css-colors/ want in deze link word er goed uitgelegd waarom bepaalde manier van kleuren laten zien in css beter is en waarom niet het geeft duidelijke voorbeelden en is makkelijk te begrijpen
+
+* Onderzoek een robuste code strategie voor het toepassen van moderne color functions en kleurenspectra, mét een nette fallback voor browsers die dit niet ondersteunen.
+>meh
+
