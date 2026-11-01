@@ -29,3 +29,10 @@
 * Onderzoek een robuste code strategie voor het toepassen van moderne color functions en kleurenspectra, mét een nette fallback voor browsers die dit niet ondersteunen.
 >meh
 
+# Code & Design review week 2
+
+* Wat betekenen de Good Design principes 4, 8 en 10 in je eigen woorden?
+> Dat je design duidelijk moet zijn, consistent en eenvoudig.
+
+* Hoe hebben ze geholpen je ontwerp beter te maken?
+> 
