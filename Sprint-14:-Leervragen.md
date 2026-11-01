@@ -53,3 +53,13 @@
 
 * Hoe kan je AI gebruiken om principes en best-practices van een framework te ontdekken?
 > Het kan het me uitleg geven en voorbeelden geven
+
+# Wrap up
+* Hoe heb jij je voorbereid op de sprint review?
+> Vragen opgeschreven, met de groep verdeeld wie wat presenteerd
+
+* [Voor na de sprint review] Hoe heeft de sprint review voorbereiding geholpen?
+> Liet ons zien welke vragen er zouden kunnen komen en waarop we ons precies kunnen voorbereiden.
+
+* Wat zou je de volgende keer anders doen?
+> Aangeven aan de groep wie begint met presenteren
