@@ -1,5 +1,15 @@
-27-3-2026
+20-11-2026
+- Gastspreker: Cyd, cydstumpel.nl
+- is freelancer
+- award websites?
+- zoekt inspo op + inspiratie orien
+- Blogs schrijven
+- webmention --> kan je interactie ophalen van hoe veel mensen hebben gezien etc
+- zie matter.js
+- svg animatie rive--> https://rive.app/
 
+
+27-3-2026
 ##Bram Duvigneau
 - Backend dev--> daarna accibillity--> iets maken dat impact
 -  
