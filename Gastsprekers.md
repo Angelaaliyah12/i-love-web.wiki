@@ -20,7 +20,7 @@ Designers: componenten libraries> in figma> tokens gebruiken
 - mac mini 
 - survice geven aan klanten waarbij je ai gebruikt om hackets en dingens checkt
 - superbase met, tricker.dev, centri( voor error handeling).
-
+- zeg tegen ai maak het op 3 manieren
 
 20-11-2026
 - Gastspreker: Cyd, cydstumpel.nl
