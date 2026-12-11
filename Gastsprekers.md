@@ -1,3 +1,27 @@
+11-12-2026
+- Gastspreker: Jeffrey Bouva: over het runnen van zijn bedrijf [Muzo Digital](https://muzo.digital/nl) en AI development.
+- Was studend cmd> label A > freelancer (bouva IT)> muzo digital (zijn eigen bedrijf)
+- Muzo doel> projecten ontwikkeln >  ai first> mensen helpen ai te gebruiken.
+- toen hij in team werkte moest hij code en design reviews doen.
+- Basis programeren belangrijk.
+- Eigen klanten wel voorbetaling om geen betaling te voorkomen enz.
+- alle oude links moesten blijven werken?? duurde vroeger langer (6weken ofz) dan nu door ai.
+- ai hebben we voor code schrijven, testen fotuen opsporten afspraken behouden. wat doen wij, klant praten, kiezen wat we bouwen, controleren en aftekekn.
+- PIM wat is pim ?agent
+- Alles word geroxored, die data wordt gebruikt. Mag altijd gesprek opnemen als je maar niet verkoopt, wel alleen als je onderdeel uitmaakt van het gesprek.> opname systeem pocket.
+- Klant contact word persoonlijker omdat je nu tijd hebt om te bellen. soft skill word hierdoor belangrijker.
+- Bent nu meer reviewer, tester dan implomenter.
+- wat heeft klant aan dat ai werkt> snel klaar>alles wordt nagekeken> klant weet al hoeveel het kost
+Designers: componenten libraries> in figma> tokens gebruiken
+- Gebruiken credits dus niet in tijd periodes aangeven werken. 
+- data niet met ai, data dus zelf testen. of eigen data gebruiken test data (dummy data).
+- Flexibiliteit belangrijk, kunnen aanpassen, goed met veranderingn om kunnen gaan.
+- Weet wat je moet prompten omdat je er zelf verstand van hebt, checks die je kan avinken dus frameworks gebruiken van is veilig.
+- mac mini 
+- survice geven aan klanten waarbij je ai gebruikt om hackets en dingens checkt
+- superbase met, tricker.dev, centri( voor error handeling).
+
+
 20-11-2026
 - Gastspreker: Cyd, cydstumpel.nl
 - is freelancer
